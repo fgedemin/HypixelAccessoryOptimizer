@@ -25,6 +25,7 @@ namespace WindowsUI
         }
 
         [Category("Behavior")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public string FieldText
         {
             get => checkBox1.Text;
@@ -32,6 +33,7 @@ namespace WindowsUI
         }
 
         [Category("Behavior")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public KeyValuePair<string, double> Enchant
         {
             get => enchant;
@@ -61,6 +63,7 @@ namespace WindowsUI
         }
 
         [Category("Behavior")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public bool Checked
         {
             get => checkBox1.Checked;
@@ -68,8 +71,11 @@ namespace WindowsUI
         }
 
         [Category("Behavior")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
+
         public bool IsUnique { get; set; }
         [Category("Behavior")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public string Group { get; set; }
 
         [Browsable(false)]
