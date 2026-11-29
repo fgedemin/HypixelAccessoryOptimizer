@@ -40,12 +40,15 @@ namespace WindowsUI
         }
 
         [Category("Behavior")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public bool IsInteger { get; set; }
 
         [Category("Behavior"), Description("Makes the Input Bounded by Maximum Value.")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public bool IsBounded { get; set; }
 
         [Category("Behavior"), Description("Sets the Maximum Value. Converts the MaxValue to Integer if IsInteger is set to true.")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public double MaxValue { get; set; } = 100;
 
         public void DefaultValue(int val = 0)

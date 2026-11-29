@@ -131,7 +131,7 @@ namespace WindowsUI
                     }
                 }
             }
-            catch(Exception ex)
+            catch (Exception)
             {
                 MessageBox.Show(e.Error.Message);
             }
