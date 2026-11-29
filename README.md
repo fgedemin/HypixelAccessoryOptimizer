@@ -13,10 +13,10 @@ Built for **Hypixel SkyBlock `v0.7.2` – `v0.7.5`**
 
 ## Prerequisites & Build
 
-- Windows with **.NET Framework 4.8** Developer Pack
-- Visual Studio (or MSBuild + NuGet restore for `WindowsUI/packages.config`)
+- Windows with [.NET 10 SDK](https://dotnet.microsoft.com/download)
+- Visual Studio (or the `dotnet` CLI)
 
-Open `HypixelAccessoryOptimizer.sln`, restore NuGet packages, and build/run the `WindowsUI` startup project.
+Open `HypixelAccessoryOptimizer.sln` and build/run the `WindowsUI` startup project.
 
 ## Usage
 
